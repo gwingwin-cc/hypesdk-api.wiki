@@ -10,6 +10,9 @@ Current structure is monolite to make developer can easier to develop and deploy
 ![image](https://github.com/gwingwin-cc/hypesdk-api/assets/8456865/d352eedf-99f3-4dd9-ab38-07fdfd6c4903)
 
 
+![image](https://github.com/gwingwin-cc/hypesdk-api/assets/8456865/eaab22ab-b148-4ebd-a426-75a7798d6bc5)
+
+
 ### Main Feature
 *    User Management
 *    Role and Permission
