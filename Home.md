@@ -7,6 +7,7 @@ Development framework is NestJS(typescript) with MariaDB as main database but fo
 
 Current structure is monolite to make developer can easier to develop and deployment in single deployment.
 
+![image](https://github.com/gwingwin-cc/hypesdk-api/assets/8456865/d352eedf-99f3-4dd9-ab38-07fdfd6c4903)
 
 ### Main Feature
 * User
