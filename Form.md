@@ -1,6 +1,8 @@
 ## Overview
 Form represent data model as user interface in Form like with prebuilt api and ui . Creating form start with create [fields](https://www.hypesdk.com/docs/form/field). After create form can work on API mode by default but we provide UI build interface that easier make UI for user to input data to form. Also provide datatable for admin can management data.
 
+when form is created backend will automatically create table in database name zz_[form_slug_name] this table will use to save form record.
+
 ## Form Field
 Represent data field in table of relation data base as form base. By reduce field type left only main type of table field. Make more easier to decide field type and Data modeling to save time in development.
 
