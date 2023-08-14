@@ -1,3 +1,6 @@
+## Authentication
+<img width="884" alt="Untitled (1)" src="https://github.com/gwingwin-cc/hypesdk-api/assets/8456865/a5f78932-8bcf-4bc2-8f79-41da6ba60d75">
+
 
 ## Permission
 HypeSDK access control is base on Permission has 2 type.
