@@ -1,4 +1,4 @@
-# Welcome to the HypeSDK wiki!
+Welcome to the HypeSDK wiki!
 
 ## HypeSDK
 concept is tools to create low-code application that developer can easier to extend and customize and also support for integration with 3rd party library, Support low-code to management data by using well-know SQL for query.
