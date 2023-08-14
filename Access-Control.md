@@ -1,4 +1,4 @@
-# Access Control
+
 ## Permission
 HypeSDK access control is base on Permission has 2 type.
 
