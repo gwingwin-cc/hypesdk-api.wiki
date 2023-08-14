@@ -1,8 +1,10 @@
 # Welcome to the HypeSDK wiki!
 
 ## HypeSDK
-concept is tools to create low-code application that developer can easier to extend and customize and also support for integration with 3rd party library, Support low-code to management data by using well-know SQL for query
+concept is tools to create low-code application that developer can easier to extend and customize and also support for integration with 3rd party library, Support low-code to management data by using well-know SQL for query.
+
 Development framework is NestJS(typescript) with MariaDB as main database but for presentation(FE) is can be any framework by follow rule and response from API.
+
 Current structure is monolite to make developer can easier to develop and deployment in single deployment.
 
 
